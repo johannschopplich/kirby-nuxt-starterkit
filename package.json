@@ -2,7 +2,7 @@
   "name": "kirby-nuxt-starterkit",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
@@ -17,11 +17,11 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "kirby-types": "^1.8.2",
-    "nuxt": "^4.6.4",
-    "nuxt-kirby": "^5.0.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.15.0",
+    "kirby-types": "^2.0.0",
+    "nuxt": "^4.7.0",
+    "nuxt-kirby": "^5.0.1",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
