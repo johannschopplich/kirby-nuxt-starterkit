@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import type { KirbyLayout } from 'kirby-types'
+import type { KirbyLayout, KirbyLayoutColumnWidth } from 'kirby-types'
 
 defineProps<{
   layouts: KirbyLayout[]
 }>()
 
-function span(width: `${string}/${string}`, columns = 12) {
+function span(width: KirbyLayoutColumnWidth, columns = 12) {
   const [a = '1', b = '1'] = width.split('/')
   return columns * (Number.parseInt(a) / Number.parseInt(b))
 }
