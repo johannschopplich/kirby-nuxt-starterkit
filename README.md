@@ -24,7 +24,7 @@ This repository ports the [Kirby Starter Kit](https://github.com/getkirby/starte
 - 🏛 Global [site data](./app/composables/site.ts) similar to Kirby's `$site`
 - 🗳 [Queries](./app/queries/) for pre-defined KQL requests
 - 🔎 Server-rendered SEO metadata
-- 📐 Prettier & ESLint
+- 📐 Oxfmt & ESLint
 - 🔢 Pre-configured [VS Code settings](./.vscode/settings.json)
 
 ## Project Structure

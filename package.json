@@ -10,8 +10,8 @@
     "preview": "nuxt preview",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier \"**/*.{css,html,json,md,mjs,ts,vue,yml}\" --write",
-    "format:check": "prettier \"**/*.{css,html,json,md,mjs,ts,vue,yml}\" --check",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "test:types": "vue-tsc -b --noEmit",
     "prepare": "nuxt prepare"
   },
@@ -22,7 +22,7 @@
     "kirby-types": "^2.0.0",
     "nuxt": "^4.7.0",
     "nuxt-kirby": "^5.0.1",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.80.0",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
   }
