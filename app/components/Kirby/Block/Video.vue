@@ -42,10 +42,6 @@ const isAutoplay = content.autoplay === 'true'
     />
     <span v-else class="video" style="--w: 16; --h: 9" v-html="content.embed" />
 
-    <figcaption
-      v-if="content.caption"
-      class="video-caption"
-      v-html="content.caption"
-    />
+    <figcaption v-if="content.caption" class="video-caption" v-html="content.caption" />
   </figure>
 </template>

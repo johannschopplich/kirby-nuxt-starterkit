@@ -3,9 +3,7 @@
 await waitForPage()
 
 const site = useSite()
-const listedChildren = computed(() =>
-  (site.value?.children ?? []).filter((i) => i.isListed),
-)
+const listedChildren = computed(() => (site.value?.children ?? []).filter((i) => i.isListed))
 </script>
 
 <template>
@@ -14,8 +12,8 @@ const listedChildren = computed(() =>
       <div class="column" style="--columns: 8">
         <h2><a href="https://getkirby.com">Made with Kirby</a></h2>
         <p>
-          Kirby: the file-based CMS that adapts to any project, loved by
-          developers and editors alike
+          Kirby: the file-based CMS that adapts to any project, loved by developers and editors
+          alike
         </p>
       </div>
 

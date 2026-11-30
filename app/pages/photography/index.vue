@@ -2,9 +2,7 @@
 import type { KirbyPhotographyData } from '~/queries'
 import { photographyQuery } from '~/queries'
 
-const page = getPageOrThrow(
-  await useKqlPage<KirbyPhotographyData>(photographyQuery),
-)
+const page = getPageOrThrow(await useKqlPage<KirbyPhotographyData>(photographyQuery))
 setPage(page)
 </script>
 
@@ -13,12 +11,7 @@ setPage(page)
     <AppIntro />
 
     <ul class="grid" style="--gutter: 1.5rem">
-      <li
-        v-for="(album, index) in page.children"
-        :key="index"
-        class="column"
-        style="--columns: 3"
-      >
+      <li v-for="(album, index) in page.children" :key="index" class="column" style="--columns: 3">
         <NuxtLink :to="`/${album.id}`">
           <figure>
             <span class="img" style="--w: 4; --h: 5">

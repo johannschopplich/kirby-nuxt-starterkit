@@ -41,10 +41,9 @@ export function useKqlPage<T>(
       transform: (response) => {
         if (!isSiteBundled) return response
 
-        const { page, ...siteData } =
-          response.result as unknown as KirbySiteData & {
-            page: T | null
-          }
+        const { page, ...siteData } = response.result as unknown as KirbySiteData & {
+          page: T | null
+        }
         site.value = siteData
         return {
           ...response,

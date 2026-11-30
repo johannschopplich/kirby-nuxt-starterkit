@@ -3,9 +3,7 @@ import type { KirbyNoteData } from '~/queries'
 import { getNoteQuery } from '~/queries'
 
 const route = useRoute()
-const page = getPageOrThrow(
-  await useKqlPage<KirbyNoteData>(getNoteQuery(route.path)),
-)
+const page = getPageOrThrow(await useKqlPage<KirbyNoteData>(getNoteQuery(route.path)))
 setPage(page)
 
 const parentRoute = computed(() => route.path.split('/').slice(0, -1).join('/'))
@@ -13,17 +11,8 @@ const parentRoute = computed(() => route.path.split('/').slice(0, -1).join('/'))
 
 <template>
   <div>
-    <a
-      v-if="page.cover"
-      :href="page.cover.original"
-      class="img"
-      style="--w: 2; --h: 1"
-    >
-      <img
-        :src="page.cover.url"
-        :alt="page.cover.alt ?? ''"
-        fetchpriority="high"
-      />
+    <a v-if="page.cover" :href="page.cover.original" class="img" style="--w: 2; --h: 1">
+      <img :src="page.cover.url" :alt="page.cover.alt ?? ''" fetchpriority="high" />
     </a>
 
     <article class="note">

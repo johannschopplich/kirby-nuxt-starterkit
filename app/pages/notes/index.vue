@@ -7,10 +7,7 @@ import { getNotesQuery } from '~/queries'
 definePageMeta({ key: (route) => route.fullPath.split('#')[0]! })
 
 const route = useRoute()
-const tag =
-  typeof route.query.tag === 'string' && route.query.tag
-    ? route.query.tag
-    : undefined
+const tag = typeof route.query.tag === 'string' && route.query.tag ? route.query.tag : undefined
 const currentPage = Math.max(Number.parseInt(String(route.query.page)), 1) || 1
 
 const page = getPageOrThrow(
@@ -48,12 +45,7 @@ function getPageLink(page: number): RouteLocationRaw {
     <AppIntro v-else />
 
     <ul class="grid">
-      <li
-        v-for="(item, index) in notes.data"
-        :key="item.id"
-        class="column"
-        style="--columns: 4"
-      >
+      <li v-for="(item, index) in notes.data" :key="item.id" class="column" style="--columns: 4">
         <AppNote :note="item" is-excerpt :is-eager="index < 3" />
       </li>
     </ul>

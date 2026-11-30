@@ -5,9 +5,7 @@ await waitForPage()
 const route = useRoute()
 const site = useSite()
 
-const listedChildren = computed(() =>
-  (site.value?.children ?? []).filter((i) => i.isListed),
-)
+const listedChildren = computed(() => (site.value?.children ?? []).filter((i) => i.isListed))
 </script>
 
 <template>
@@ -21,9 +19,7 @@ const listedChildren = computed(() =>
         v-for="item in listedChildren"
         :key="item.id"
         :to="`/${item.id}`"
-        :aria-current="
-          route.path.startsWith(`/${item.id}`) ? 'page' : undefined
-        "
+        :aria-current="route.path.startsWith(`/${item.id}`) ? 'page' : undefined"
       >
         {{ item.title }}
       </NuxtLink>

@@ -19,9 +19,7 @@ export function setPage<T extends KirbySharedPageData & Record<string, any>>(
 
   const { siteUrl } = useRuntimeConfig().public
   const site = useSite()
-  const title = page.title
-    ? `${page.title} – ${site.value.title}`
-    : site.value.title
+  const title = page.title ? `${page.title} – ${site.value.title}` : site.value.title
   const description = page.description || site.value.description
   const path = options.canonicalPath ?? useRoute().path
   const url = siteUrl.replace(/\/+$/, '') + path

@@ -26,11 +26,7 @@ function span(width: KirbyLayoutColumnWidth, columns = 12) {
         class="column"
         :style="`--columns: ${span(column.width)}`"
       >
-        <KirbyBlocks
-          :blocks="column.blocks"
-          :is-above-fold="layoutIndex === 0"
-          class="text"
-        />
+        <KirbyBlocks :blocks="column.blocks" :is-above-fold="layoutIndex === 0" class="text" />
       </div>
     </section>
   </div>

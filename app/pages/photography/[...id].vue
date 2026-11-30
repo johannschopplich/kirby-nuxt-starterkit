@@ -2,9 +2,7 @@
 import type { KirbyAlbumData } from '~/queries'
 import { getAlbumQuery } from '~/queries'
 
-const page = getPageOrThrow(
-  await useKqlPage<KirbyAlbumData>(getAlbumQuery(useRoute().path)),
-)
+const page = getPageOrThrow(await useKqlPage<KirbyAlbumData>(getAlbumQuery(useRoute().path)))
 setPage(page)
 </script>
 
@@ -21,10 +19,7 @@ setPage(page)
         <ul class="album-gallery">
           <li v-for="(image, index) in page.gallery" :key="index">
             <a :href="image.url">
-              <figure
-                class="img"
-                :style="`--w: ${image.width}; --h: ${image.height}`"
-              >
+              <figure class="img" :style="`--w: ${image.width}; --h: ${image.height}`">
                 <img
                   :src="image.resized.url"
                   :alt="image.alt ?? ''"

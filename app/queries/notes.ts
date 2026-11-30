@@ -52,9 +52,7 @@ export function getNotesQuery({
   page = 1,
 }: { tag?: string; page?: number } = {}): KirbyQuerySchema {
   // A quote or backslash would break the KQL string literal.
-  const tagFilter = tag
-    ? `.filterBy("tags", "${tag.replace(/["\\]/g, '')}", ",")`
-    : ''
+  const tagFilter = tag ? `.filterBy("tags", "${tag.replace(/["\\]/g, '')}", ",")` : ''
 
   return {
     query: 'page("notes")',

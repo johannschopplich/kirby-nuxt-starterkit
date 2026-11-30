@@ -2,10 +2,7 @@ import type { KirbyQueryResponse } from 'kirby-types'
 import type { Ref } from 'vue'
 
 export function getPageOrThrow<T>(
-  {
-    data,
-    error,
-  }: { data: Ref<KirbyQueryResponse<T> | undefined>; error: Ref<unknown> },
+  { data, error }: { data: Ref<KirbyQueryResponse<T> | undefined>; error: Ref<unknown> },
   isNotFound?: (page: T) => boolean,
 ): T {
   if (error.value) {

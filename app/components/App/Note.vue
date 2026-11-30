@@ -22,11 +22,7 @@ defineProps<{
         </figure>
 
         <h2 class="note-excerpt-title">{{ note.title }}</h2>
-        <time
-          v-if="note.published"
-          class="note-excerpt-date"
-          :datetime="note.date"
-        >
+        <time v-if="note.published" class="note-excerpt-date" :datetime="note.date">
           {{ note.published }}
         </time>
       </header>

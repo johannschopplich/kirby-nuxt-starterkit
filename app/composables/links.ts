@@ -1,16 +1,12 @@
 import type { MaybeRefOrGetter } from 'vue'
 
-export function useInternalLinks(
-  element: MaybeRefOrGetter<HTMLElement | undefined | null>,
-) {
+export function useInternalLinks(element: MaybeRefOrGetter<HTMLElement | undefined | null>) {
   if (import.meta.client) {
     const route = useRoute()
 
     const scrollToHash = () => {
       if (window.location.hash) {
-        document
-          .querySelector(window.location.hash)
-          ?.scrollIntoView({ behavior: 'smooth' })
+        document.querySelector(window.location.hash)?.scrollIntoView({ behavior: 'smooth' })
       }
     }
 

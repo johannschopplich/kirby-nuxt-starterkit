@@ -39,10 +39,6 @@ const src = isWeb ? props.block.content.src : image?.url
       />
     </a>
 
-    <figcaption
-      v-if="block.content.caption"
-      class="img-caption"
-      v-html="block.content.caption"
-    />
+    <figcaption v-if="block.content.caption" class="img-caption" v-html="block.content.caption" />
   </figure>
 </template>

@@ -39,11 +39,7 @@ const blockComponents: Record<string, Component> = {
       <component
         :is="blockComponents[block.type]"
         :block="block"
-        v-bind="
-          isAboveFold && index === 0 && block.type === 'image'
-            ? { isEager: true }
-            : {}
-        "
+        v-bind="isAboveFold && index === 0 && block.type === 'image' ? { isEager: true } : {}"
       />
     </template>
   </div>

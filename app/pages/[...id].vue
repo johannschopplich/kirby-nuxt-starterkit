@@ -2,9 +2,7 @@
 import type { KirbyPageData } from '~/queries'
 import { getPageQuery } from '~/queries'
 
-const page = getPageOrThrow(
-  await useKqlPage<KirbyPageData>(getPageQuery(useRoute().path)),
-)
+const page = getPageOrThrow(await useKqlPage<KirbyPageData>(getPageQuery(useRoute().path)))
 setPage(page)
 </script>
 

@@ -1,9 +1,6 @@
 <template>
   <span class="social">
-    <a
-      href="https://mastodon.social/@getkirby"
-      aria-label="Follow us on Mastodon"
-    >
+    <a href="https://mastodon.social/@getkirby" aria-label="Follow us on Mastodon">
       <svg
         aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
@@ -17,10 +14,7 @@
         />
       </svg>
     </a>
-    <a
-      href="https://instagram.com/getkirby"
-      aria-label="Follow us on Instagram"
-    >
+    <a href="https://instagram.com/getkirby" aria-label="Follow us on Instagram">
       <svg
         aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
@@ -38,10 +32,7 @@
         />
       </svg>
     </a>
-    <a
-      href="https://youtube.com/kirbycasts"
-      aria-label="Watch our videos on YouTube"
-    >
+    <a href="https://youtube.com/kirbycasts" aria-label="Watch our videos on YouTube">
       <svg
         aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
