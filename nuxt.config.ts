@@ -3,6 +3,10 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2026-11-01',
 
+  future: {
+    compatibilityVersion: 5,
+  },
+
   css: ['~/assets/css/main.css'],
 
   runtimeConfig: {
