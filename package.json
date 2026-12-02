@@ -20,7 +20,7 @@
     "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "kirby-types": "^2.0.0",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "nuxt-kirby": "^5.0.1",
     "oxfmt": "^0.80.0",
     "typescript": "^6.0.3",
