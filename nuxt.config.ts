@@ -22,4 +22,9 @@ export default defineNuxtConfig({
   routeRules: {
     '/home': { redirect: { to: '/', statusCode: 302 } },
   },
+
+  experimental: {
+    early404: false,
+    staticRoutes: true,
+  },
 })
