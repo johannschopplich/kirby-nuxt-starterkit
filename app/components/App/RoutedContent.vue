@@ -26,6 +26,10 @@ function handleClick(event: MouseEvent) {
     return
   }
 
+  // A file such as `/robots.txt` stays with the browser too, as the catch-all page
+  // would claim its path.
+  if (/\.\w+$/.test(link.pathname)) return
+
   event.preventDefault()
   // The router scrolls to an anchor, even one the URL already names.
   navigateTo(link.pathname + link.search + link.hash)
