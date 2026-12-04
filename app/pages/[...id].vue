@@ -9,6 +9,6 @@ setPage(page)
 <template>
   <article>
     <h1 class="h1">{{ page.title }}</h1>
-    <div class="text" v-html="page.text" />
+    <AppRoutedContent class="text" :html="page.text" />
   </article>
 </template>

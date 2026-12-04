@@ -32,7 +32,7 @@ if (page) {
   <NuxtLayout>
     <article v-if="page">
       <h1 class="h1">{{ page.title }}</h1>
-      <div class="text" v-html="page.text" />
+      <AppRoutedContent class="text" :html="page.text" />
     </article>
     <article v-else>
       <h1 class="h1">{{ error.status }}</h1>

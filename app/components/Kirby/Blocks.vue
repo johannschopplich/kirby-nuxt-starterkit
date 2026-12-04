@@ -34,7 +34,7 @@ const blockComponents: Record<string, Component> = {
 </script>
 
 <template>
-  <div>
+  <AppRoutedContent>
     <template v-for="(block, index) in blocks" :key="index">
       <component
         :is="blockComponents[block.type]"
@@ -42,5 +42,5 @@ const blockComponents: Record<string, Component> = {
         v-bind="isAboveFold && index === 0 && block.type === 'image' ? { isEager: true } : {}"
       />
     </template>
-  </div>
+  </AppRoutedContent>
 </template>

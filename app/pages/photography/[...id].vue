@@ -12,7 +12,7 @@ setPage(page)
 
     <div class="grid">
       <div class="column" style="--columns: 4">
-        <div class="text" v-html="page.text" />
+        <AppRoutedContent class="text" :html="page.text" />
       </div>
 
       <div class="column" style="--columns: 8">

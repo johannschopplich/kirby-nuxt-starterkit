@@ -1,9 +1,3 @@
-<script setup lang="ts">
-// Routes internal links in Kirby's HTML content through the router.
-const main = useTemplateRef('main')
-useInternalLinks(main)
-</script>
-
 <template>
   <Html lang="en">
     <Head>
@@ -13,7 +7,7 @@ useInternalLinks(main)
     <Body>
       <AppHeader />
 
-      <main ref="main" class="main">
+      <main class="main">
         <slot />
       </main>
 
