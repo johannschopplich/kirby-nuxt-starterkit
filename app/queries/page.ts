@@ -18,7 +18,7 @@ export const sharedQuerySelects = {
   title: true,
   intendedTemplate: true,
   cover: {
-    query: 'page.content.cover.toFile?.resize(1200)',
+    query: 'page.content.cover.toFile?.thumb("cover")',
     select: ['url'],
   },
 } satisfies KirbyQuerySchema['select']

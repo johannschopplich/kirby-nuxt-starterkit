@@ -27,7 +27,7 @@ export function getAlbumQuery(pageId: string): KirbyQuerySchema {
         query: 'page.images.sortBy("sort", "filename")',
         select: {
           resized: {
-            query: 'file.resize(800)',
+            query: 'file.thumb("gallery")',
             select: ['url'],
           },
           width: true,

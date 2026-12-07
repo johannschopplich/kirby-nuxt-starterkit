@@ -33,7 +33,7 @@ export function getNoteQuery(pageId: string): KirbyQuerySchema {
       cover: {
         query: 'page.content.cover.toFile ?? page.image',
         select: {
-          url: 'file.crop(1200, 600).url',
+          url: 'file.thumb("note-cover").url',
           original: 'file.url',
           alt: true,
         },

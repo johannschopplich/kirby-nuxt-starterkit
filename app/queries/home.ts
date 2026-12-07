@@ -30,7 +30,7 @@ export const homeQuery: KirbyQuerySchema = {
           query: 'page.content.cover.toFile ?? page.image',
           select: {
             resized: {
-              query: 'file.resize(1024, 1024)',
+              query: 'file.thumb("album-cover")',
               select: ['url'],
             },
             alt: true,

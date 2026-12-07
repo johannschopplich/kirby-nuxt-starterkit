@@ -39,7 +39,7 @@ export const noteCardQuerySelects = {
   cover: {
     query: 'page.content.cover.toFile ?? page.image',
     select: {
-      url: 'file.crop(320, 180).url',
+      url: 'file.thumb("note-card").url',
       alt: true,
     },
   },

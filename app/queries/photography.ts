@@ -29,7 +29,7 @@ export const photographyQuery: KirbyQuerySchema = {
           query: 'page.content.cover.toFile ?? page.image',
           select: {
             cropped: {
-              query: 'file.crop(400, 500)',
+              query: 'file.thumb("album-card")',
               select: ['url'],
             },
             url: true,
