@@ -1,0 +1,19 @@
+{
+  "$schema": "https://www.unpkg.com/wrangler/config-schema.json",
+  "name": "kirby-nuxt-starter",
+  "main": "./.output/server/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "no_nodejs_compat_v2"],
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "kirby-nuxt-starter.byjohann.dev",
+      "custom_domain": true,
+    },
+  ],
+  "assets": {
+    "directory": "./.output/public",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+  },
+}

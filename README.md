@@ -58,7 +58,7 @@ Every push to `main` builds the app with the `cloudflare_module` preset and depl
 
 In a fork, change:
 
-- `name` in [`wrangler.toml`](./wrangler.toml), and the `routes` pattern to a domain on your Cloudflare account – without one, drop `[[routes]]` and set `workers_dev = true`
+- `name` in [`wrangler.jsonc`](./wrangler.jsonc), and the `routes` pattern to a domain on your Cloudflare account – without one, drop `routes` and set `"workers_dev": true`
 - `siteUrl` in [`nuxt.config.ts`](./nuxt.config.ts)
 
 For another host, build with `pnpm run build` and follow the [Nuxt deployment docs](https://nuxt.com/docs/getting-started/deployment).
