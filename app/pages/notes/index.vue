@@ -25,10 +25,10 @@ setPage(page, {
 
 const notes = page.children
 
-function getPageLink(page: number): RouteLocationRaw {
+function getPageLink(pageNumber: number): RouteLocationRaw {
   return {
     path: route.path,
-    query: { tag, page: page > 1 ? page : undefined },
+    query: { tag, page: pageNumber > 1 ? pageNumber : undefined },
   }
 }
 </script>

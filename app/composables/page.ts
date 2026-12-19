@@ -23,7 +23,7 @@ export function setPage<T extends KirbySharedPageData & Record<string, any>>(
   const description = page.description || site.value.description
   const path = options.canonicalPath ?? useRoute().path
   const url = siteUrl.replace(/\/+$/, '') + path
-  const image = page.cover?.url
+  const imageUrl = page.cover?.url
 
   useHead({
     bodyAttrs: {
@@ -46,11 +46,11 @@ export function setPage<T extends KirbySharedPageData & Record<string, any>>(
       ogDescription: description,
       ogUrl: url,
       ogType: 'website',
-      ...(image && { ogImage: image }),
+      ...(imageUrl && { ogImage: imageUrl }),
       twitterTitle: title,
       twitterDescription: description,
-      twitterCard: image ? 'summary_large_image' : 'summary',
-      ...(image && { twitterImage: image }),
+      twitterCard: imageUrl ? 'summary_large_image' : 'summary',
+      ...(imageUrl && { twitterImage: imageUrl }),
     })
   }
 

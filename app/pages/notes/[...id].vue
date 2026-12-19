@@ -6,7 +6,7 @@ const route = useRoute()
 const page = getPageOrThrow(await useKqlPage<KirbyNoteData>(getNoteQuery(route.path)))
 setPage(page)
 
-const parentRoute = computed(() => route.path.split('/').slice(0, -1).join('/'))
+const parentPath = computed(() => route.path.split('/').slice(0, -1).join('/'))
 </script>
 
 <template>
@@ -28,7 +28,7 @@ const parentRoute = computed(() => route.path.split('/').slice(0, -1).join('/'))
       <footer class="note-footer">
         <ul v-if="page.tags" class="note-tags">
           <li v-for="(tag, index) in page.tags" :key="index">
-            <NuxtLink :to="{ path: parentRoute, query: { tag } }">
+            <NuxtLink :to="{ path: parentPath, query: { tag } }">
               {{ tag }}
             </NuxtLink>
           </li>
