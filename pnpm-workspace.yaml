@@ -1,4 +1,6 @@
 minimumReleaseAgeExcludePrune: true
+minimumReleaseAgeExclude:
+  - kirby-types@2.1.1
 
 trustPolicy: no-downgrade
 
