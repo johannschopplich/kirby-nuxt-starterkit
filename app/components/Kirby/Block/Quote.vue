@@ -7,8 +7,10 @@ defineProps<{
 </script>
 
 <template>
-  <blockquote>
-    <div v-html="block.content.text" />
-    <footer v-if="block.content.citation" v-html="block.content.citation" />
-  </blockquote>
+  <figure>
+    <blockquote>
+      <p v-html="block.content.text" />
+    </blockquote>
+    <figcaption v-if="block.content.citation" v-html="block.content.citation" />
+  </figure>
 </template>

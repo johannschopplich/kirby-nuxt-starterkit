@@ -219,7 +219,8 @@ h6 {
 .text dt {
   font-weight: 600;
 }
-.text blockquote {
+.text blockquote:not(figure > *),
+.text figure:has(> blockquote) {
   font-size: 1.25rem;
   line-height: 1.325em;
   border-left: 2px solid var(--color-black);
@@ -227,14 +228,14 @@ h6 {
   margin: 3rem 0;
   max-width: 25rem;
 }
-.text blockquote footer {
+.text blockquote + figcaption {
   font-size: 0.875rem;
   font-style: italic;
 }
 .text figure {
   margin: 3rem 0;
 }
-.text figcaption {
+.text figcaption:not(blockquote + *) {
   padding-top: 0.75rem;
   color: var(--color-text-grey);
 }
