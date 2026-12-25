@@ -32,6 +32,7 @@ const listedChildren = computed(() => (site.value?.children ?? []).filter((i) =>
 <style scoped>
 .menu {
   display: flex;
+  flex-wrap: wrap;
 }
 .menu a {
   padding: 1rem;
