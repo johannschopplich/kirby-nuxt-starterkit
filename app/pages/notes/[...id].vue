@@ -61,10 +61,9 @@ const parentPath = computed(() => route.path.split('/').slice(0, -1).join('/'))
 }
 .note-tags {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin-bottom: 1.5rem;
-}
-.note-tags li {
-  margin-right: 0.5rem;
 }
 .note-tags a {
   padding: 0.5rem 1rem;
